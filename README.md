@@ -1,7 +1,7 @@
 # metadata_repo.bzl
 
-Drop-in replacements for Bazel's built-in `http_archive`, `http_file`, `http_jar`
-and `git_repository` repository rules additionally generating
+Almost drop-in replacements for Bazel's built-in `http_archive`, `http_file`, `http_jar`
+and `git_repository` repository rules. Only enforcing `purl_pattern` to additionally generate
 [`@package_metadata`](https://github.com/bazel-contrib/supply-chain) targets so
 external dependencies show up in SBOMs.
 
